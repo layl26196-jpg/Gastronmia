@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Reservas - Gastronomia Moçambicana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gastronomia Moçambicana</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+              <li><a href="sobre.html">sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Faça a sua Reserva</h2>
+        <form>
+            <label>Nome:</label><br>
+            <input type="text" name="nome" required><br><br>
+
+            <label>Data:</label><br>
+            <input type="date" name="data" required><br><br>
+
+            <label>Hora:</label><br>
+            <input type="time" name="hora" required><br><br>
+
+            <label>Número de pessoas:</label><br>
+            <input type="number" name="pessoas" min="1" required><br><br>
+
+            <button type="submit">Reservar</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Gastronomia Moçambicana</p>
+    </footer>
+</body>
+</html>
+
